@@ -1,0 +1,528 @@
+{
+  "courses": [
+    {
+      "level": "A1",
+      "title": "Beginner Finnish",
+      "description": "Build the foundations: sounds, greetings, simple sentences and everyday needs.",
+      "units": 6
+    },
+    {
+      "level": "A2",
+      "title": "Elementary Finnish",
+      "description": "Talk about familiar routines, past events, plans and practical situations.",
+      "units": 5
+    },
+    {
+      "level": "B1",
+      "title": "Intermediate Finnish",
+      "description": "Handle everyday interactions independently and explain experiences and opinions.",
+      "units": 5
+    },
+    {
+      "level": "B2",
+      "title": "Upper-intermediate Finnish",
+      "description": "Develop fluent discussion, nuanced writing and comprehension of complex topics.",
+      "units": 4
+    },
+    {
+      "level": "C1",
+      "title": "Advanced Finnish",
+      "description": "Use Finnish flexibly and precisely in academic, professional and social contexts.",
+      "units": 4
+    }
+  ],
+  "lessons": [
+    {
+      "id": "a1-01",
+      "level": "A1",
+      "unit": 1,
+      "title": "Greetings and introductions",
+      "duration": "15 min",
+      "objective": "Greet someone and introduce yourself.",
+      "explanation": "Finnish greetings are often simple. Hei and moi are common ways to say hello. Minä olen means 'I am'. In natural Finnish, the pronoun minä is often omitted when the verb ending makes the subject clear.",
+      "examples": [
+        {
+          "fi": "Hei!",
+          "en": "Hello!"
+        },
+        {
+          "fi": "Minä olen Anna.",
+          "en": "I am Anna."
+        },
+        {
+          "fi": "Mikä sinun nimesi on?",
+          "en": "What is your name?"
+        },
+        {
+          "fi": "Hauska tutustua.",
+          "en": "Nice to meet you."
+        }
+      ],
+      "key_points": [
+        "hei = hello",
+        "minä = I",
+        "olen = am",
+        "sinä = you (singular)"
+      ]
+    },
+    {
+      "id": "a1-02",
+      "level": "A1",
+      "unit": 1,
+      "title": "The Finnish sound system",
+      "duration": "20 min",
+      "objective": "Recognise Finnish vowels and long/short sounds.",
+      "explanation": "Finnish spelling is regular: letters usually represent consistent sounds. Vowel harmony affects many suffixes. A doubled vowel or consonant is held longer and can change meaning, so kuusi and kusi are not interchangeable.",
+      "examples": [
+        {
+          "fi": "tuli",
+          "en": "fire"
+        },
+        {
+          "fi": "tuuli",
+          "en": "wind"
+        },
+        {
+          "fi": "tulli",
+          "en": "customs"
+        }
+      ],
+      "key_points": [
+        "Finnish has eight vowel letters: a, e, i, o, u, y, ä, ö.",
+        "Long sounds are written with doubled letters.",
+        "Stress normally falls on the first syllable."
+      ]
+    },
+    {
+      "id": "a1-03",
+      "level": "A1",
+      "unit": 2,
+      "title": "Numbers and basic questions",
+      "duration": "20 min",
+      "objective": "Use numbers and ask simple questions.",
+      "explanation": "Learn the numbers and question words. Finnish question words commonly begin with k: kuka (who), mikä (what), missä (where), milloin (when), miksi (why), miten (how).",
+      "examples": [
+        {
+          "fi": "yksi, kaksi, kolme",
+          "en": "one, two, three"
+        },
+        {
+          "fi": "Missä asema on?",
+          "en": "Where is the station?"
+        },
+        {
+          "fi": "Paljonko tämä maksaa?",
+          "en": "How much does this cost?"
+        }
+      ],
+      "key_points": [
+        "yksi = one; kaksi = two; kolme = three",
+        "missä = where (location)",
+        "paljonko = how much"
+      ]
+    },
+    {
+      "id": "a1-04",
+      "level": "A1",
+      "unit": 3,
+      "title": "Personal pronouns and olla",
+      "duration": "20 min",
+      "objective": "Use personal pronouns and the verb olla (to be).",
+      "explanation": "Olla is an important irregular verb. Its present forms are olen, olet, on, olemme, olette and ovat. Finnish often drops subject pronouns in ordinary sentences.",
+      "examples": [
+        {
+          "fi": "Minä olen opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "Sinä olet ystävällinen.",
+          "en": "You are friendly."
+        },
+        {
+          "fi": "Me olemme Suomessa.",
+          "en": "We are in Finland."
+        }
+      ],
+      "key_points": [
+        "minä olen = I am",
+        "sinä olet = you are",
+        "hän on = he/she is"
+      ]
+    },
+    {
+      "id": "a1-05",
+      "level": "A1",
+      "unit": 4,
+      "title": "Everyday vocabulary: food and café",
+      "duration": "15 min",
+      "objective": "Order a drink or snack politely.",
+      "explanation": "You can use haluaisin (I would like) to make a polite request. Kiitos means thank you and ole hyvä means please / here you are, depending on context.",
+      "examples": [
+        {
+          "fi": "Haluaisin kahvin, kiitos.",
+          "en": "I would like a coffee, please."
+        },
+        {
+          "fi": "Vettä, kiitos.",
+          "en": "Water, please."
+        },
+        {
+          "fi": "Paljonko se maksaa?",
+          "en": "How much does it cost?"
+        }
+      ],
+      "key_points": [
+        "kahvi = coffee",
+        "vesi = water",
+        "leipä = bread",
+        "kiitos = thank you"
+      ]
+    },
+    {
+      "id": "a1-06",
+      "level": "A1",
+      "unit": 5,
+      "title": "Simple sentence structure",
+      "duration": "25 min",
+      "objective": "Build basic affirmative and negative sentences.",
+      "explanation": "A neutral Finnish clause often follows subject–verb–object order, but word order can change with emphasis. The negative word is conjugated: en, et, ei, emme, ette, eivät. The main verb appears in a special connegative form.",
+      "examples": [
+        {
+          "fi": "Puhun suomea.",
+          "en": "I speak Finnish."
+        },
+        {
+          "fi": "En puhu suomea vielä.",
+          "en": "I do not speak Finnish yet."
+        },
+        {
+          "fi": "Hän asuu Helsingissä.",
+          "en": "He/she lives in Helsinki."
+        }
+      ],
+      "key_points": [
+        "puhua = to speak",
+        "puhun = I speak",
+        "en puhu = I do not speak"
+      ]
+    },
+    {
+      "id": "a2-01",
+      "level": "A2",
+      "unit": 1,
+      "title": "Daily routines and time",
+      "duration": "25 min",
+      "objective": "Describe a typical day and tell the time.",
+      "explanation": "Use present-tense verbs and time expressions to describe routines. The inessive case (-ssa/-ssä) often expresses being inside or at a place: työssä (at work), koulussa (at school).",
+      "examples": [
+        {
+          "fi": "Herään kello seitsemän.",
+          "en": "I wake up at seven."
+        },
+        {
+          "fi": "Menin töihin bussilla.",
+          "en": "I went to work by bus."
+        },
+        {
+          "fi": "Illalla luen kirjaa.",
+          "en": "In the evening I read a book."
+        }
+      ],
+      "key_points": [
+        "aamulla = in the morning",
+        "illalla = in the evening",
+        "kello seitsemän = seven o'clock"
+      ]
+    },
+    {
+      "id": "a2-02",
+      "level": "A2",
+      "unit": 2,
+      "title": "The past tense",
+      "duration": "30 min",
+      "objective": "Talk about completed past events.",
+      "explanation": "The Finnish imperfect is commonly used for past events. Many verbs form it with -i-, but stem changes and consonant gradation matter. Learn common forms in context rather than relying on one rule.",
+      "examples": [
+        {
+          "fi": "Eilen kävin kaupassa.",
+          "en": "Yesterday I went to the shop."
+        },
+        {
+          "fi": "Katsoimme elokuvan.",
+          "en": "We watched a film."
+        },
+        {
+          "fi": "Mitä teit viikonloppuna?",
+          "en": "What did you do at the weekend?"
+        }
+      ],
+      "key_points": [
+        "eilen = yesterday",
+        "viime viikolla = last week",
+        "kävin = I went / visited"
+      ]
+    },
+    {
+      "id": "b1-01",
+      "level": "B1",
+      "unit": 1,
+      "title": "Explaining experiences and opinions",
+      "duration": "30 min",
+      "objective": "Describe experiences and give reasons for opinions.",
+      "explanation": "At B1, connect ideas with koska (because), vaikka (although), siksi (therefore) and kuitenkin (however). Use examples and supporting details to make your meaning clear.",
+      "examples": [
+        {
+          "fi": "Pidän opiskelusta, koska opin uusia asioita.",
+          "en": "I like studying because I learn new things."
+        },
+        {
+          "fi": "Vaikka sää on kylmä, lähden kävelylle.",
+          "en": "Although the weather is cold, I am going for a walk."
+        }
+      ],
+      "key_points": [
+        "koska = because",
+        "vaikka = although",
+        "kuitenkin = however"
+      ]
+    },
+    {
+      "id": "b2-01",
+      "level": "B2",
+      "unit": 1,
+      "title": "Nuanced discussion and argumentation",
+      "duration": "35 min",
+      "objective": "Present a structured argument and qualify a viewpoint.",
+      "explanation": "B2 communication requires more than correct grammar: organise claims, evidence, counterarguments and conclusions. Useful expressions include toisaalta (on the other hand), siitä huolimatta (despite that) and näkökulmastani (from my perspective).",
+      "examples": [
+        {
+          "fi": "Toisaalta etätyö lisää joustavuutta, mutta se voi vähentää yhteisöllisyyttä.",
+          "en": "On the other hand, remote work increases flexibility, but it can reduce a sense of community."
+        }
+      ],
+      "key_points": [
+        "toisaalta = on the other hand",
+        "siitä huolimatta = despite that",
+        "näkökulma = perspective"
+      ]
+    },
+    {
+      "id": "c1-01",
+      "level": "C1",
+      "unit": 1,
+      "title": "Academic and professional register",
+      "duration": "40 min",
+      "objective": "Distinguish formal, neutral and conversational Finnish.",
+      "explanation": "C1 users adapt register to audience and purpose. Formal writing often uses precise nominal expressions and carefully structured clauses, while spoken Finnish may use colloquial forms. Avoid assuming spoken forms are appropriate in formal documents.",
+      "examples": [
+        {
+          "fi": "Tulokset viittaavat siihen, että menetelmää on syytä tarkastella uudelleen.",
+          "en": "The results suggest that the method should be reconsidered."
+        },
+        {
+          "fi": "Tämän perusteella voidaan päätellä, että...",
+          "en": "On this basis, it can be concluded that..."
+        }
+      ],
+      "key_points": [
+        "viitata siihen, että = indicate that",
+        "tarkastella = examine",
+        "päätellä = conclude"
+      ]
+    }
+  ],
+  "vocabulary": [
+    [
+      "hei",
+      "hello",
+      "A1",
+      "greetings"
+    ],
+    [
+      "kiitos",
+      "thank you",
+      "A1",
+      "greetings"
+    ],
+    [
+      "ole hyvä",
+      "please / you're welcome",
+      "A1",
+      "greetings"
+    ],
+    [
+      "näkemiin",
+      "goodbye",
+      "A1",
+      "greetings"
+    ],
+    [
+      "minä",
+      "I",
+      "A1",
+      "people"
+    ],
+    [
+      "sinä",
+      "you (singular)",
+      "A1",
+      "people"
+    ],
+    [
+      "hän",
+      "he / she",
+      "A1",
+      "people"
+    ],
+    [
+      "ystävä",
+      "friend",
+      "A1",
+      "people"
+    ],
+    [
+      "vesi",
+      "water",
+      "A1",
+      "food"
+    ],
+    [
+      "kahvi",
+      "coffee",
+      "A1",
+      "food"
+    ],
+    [
+      "leipä",
+      "bread",
+      "A1",
+      "food"
+    ],
+    [
+      "maito",
+      "milk",
+      "A1",
+      "food"
+    ],
+    [
+      "koti",
+      "home",
+      "A1",
+      "places"
+    ],
+    [
+      "koulu",
+      "school",
+      "A1",
+      "places"
+    ],
+    [
+      "asema",
+      "station",
+      "A1",
+      "places"
+    ],
+    [
+      "kauppa",
+      "shop",
+      "A1",
+      "places"
+    ],
+    [
+      "puhua",
+      "to speak",
+      "A1",
+      "verbs"
+    ],
+    [
+      "olla",
+      "to be",
+      "A1",
+      "verbs"
+    ],
+    [
+      "mennä",
+      "to go",
+      "A1",
+      "verbs"
+    ],
+    [
+      "tulla",
+      "to come",
+      "A1",
+      "verbs"
+    ],
+    [
+      "eilen",
+      "yesterday",
+      "A2",
+      "time"
+    ],
+    [
+      "huomenna",
+      "tomorrow",
+      "A2",
+      "time"
+    ],
+    [
+      "viikonloppu",
+      "weekend",
+      "A2",
+      "time"
+    ],
+    [
+      "työ",
+      "work",
+      "A2",
+      "work"
+    ],
+    [
+      "kokemus",
+      "experience",
+      "B1",
+      "abstract"
+    ],
+    [
+      "mielipide",
+      "opinion",
+      "B1",
+      "abstract"
+    ],
+    [
+      "vaikuttaa",
+      "to influence / seem",
+      "B1",
+      "verbs"
+    ],
+    [
+      "näkökulma",
+      "perspective",
+      "B2",
+      "abstract"
+    ],
+    [
+      "perustelu",
+      "justification / argument",
+      "B2",
+      "abstract"
+    ],
+    [
+      "täsmällinen",
+      "precise",
+      "C1",
+      "adjectives"
+    ],
+    [
+      "olennainen",
+      "essential / relevant",
+      "C1",
+      "adjectives"
+    ],
+    [
+      "tarkastella",
+      "to examine",
+      "C1",
+      "verbs"
+    ]
+  ]
+}
